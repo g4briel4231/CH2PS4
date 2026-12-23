@@ -1,0 +1,96 @@
+diff --git a/LibForge/LibForge/LibForge.csproj b/LibForge/LibForge/LibForge.csproj
+index fedf575..3c7b417 100644
+--- a/LibForge/LibForge/LibForge.csproj
++++ b/LibForge/LibForge/LibForge.csproj
+@@ -40,10 +40,12 @@
+   </PropertyGroup>
+   <ItemGroup>
+     <Reference Include="DtxCS">
+-      <HintPath>..\..\Dependencies\DtxCS.dll</HintPath>
++      <HintPath Condition="'$(CH2PS4DependencyDirectory)' == ''">..\..\Dependencies\DtxCS.dll</HintPath>
++      <HintPath Condition="'$(CH2PS4DependencyDirectory)' != ''">$(CH2PS4DependencyDirectory)\DtxCS.dll</HintPath>
+     </Reference>
+     <Reference Include="MidiCS">
+-      <HintPath>..\..\Dependencies\MidiCS.dll</HintPath>
++      <HintPath Condition="'$(CH2PS4DependencyDirectory)' == ''">..\..\Dependencies\MidiCS.dll</HintPath>
++      <HintPath Condition="'$(CH2PS4DependencyDirectory)' != ''">$(CH2PS4DependencyDirectory)\MidiCS.dll</HintPath>
+     </Reference>
+     <Reference Include="System" />
+     <Reference Include="System.Core" />
+@@ -123,14 +125,23 @@
+     <Compile Include="Util\WriterBase.cs" />
+   </ItemGroup>
+   <ItemGroup>
+-    <ProjectReference Include="..\..\Dependencies\GameArchives\Library\GameArchives.csproj">
++    <ProjectReference Condition="'$(CH2PS4DependencyDirectory)' == ''" Include="..\..\Dependencies\GameArchives\Library\GameArchives.csproj">
+       <Project>{906748f0-3a55-4b20-bccb-9dc7187f1d5e}</Project>
+       <Name>GameArchives</Name>
+     </ProjectReference>
+-    <ProjectReference Include="..\..\Dependencies\LibOrbisPkg\LibOrbisPkg\LibOrbisPkg.csproj">
++    <ProjectReference Condition="'$(CH2PS4DependencyDirectory)' == ''" Include="..\..\Dependencies\LibOrbisPkg\LibOrbisPkg\LibOrbisPkg.csproj">
+       <Project>{b053f491-ff0f-4cbb-b03b-520591bb0441}</Project>
+       <Name>LibOrbisPkg</Name>
+     </ProjectReference>
+   </ItemGroup>
++  <!-- CH2PS4 reconstruction: use locally supplied dependencies, never bundle them by default. -->
++  <ItemGroup Condition="'$(CH2PS4DependencyDirectory)' != ''">
++    <Reference Include="GameArchives">
++      <HintPath>$(CH2PS4DependencyDirectory)\GameArchives.dll</HintPath>
++    </Reference>
++    <Reference Include="LibOrbisPkg">
++      <HintPath>$(CH2PS4DependencyDirectory)\LibOrbisPkg.dll</HintPath>
++    </Reference>
++  </ItemGroup>
+   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+ </Project>
+\ No newline at end of file
+diff --git a/LibForge/LibForge/Properties/AssemblyInfo.cs b/LibForge/LibForge/Properties/AssemblyInfo.cs
+index 9700c69..0ca4d19 100644
+--- a/LibForge/LibForge/Properties/AssemblyInfo.cs
++++ b/LibForge/LibForge/Properties/AssemblyInfo.cs
+@@ -32,5 +32,7 @@ using System.Runtime.InteropServices;
+ // You can specify all the values or you can default the Build and Revision Numbers
+ // by using the '*' as shown below:
+ // [assembly: AssemblyVersion("1.0.*")]
+-[assembly: AssemblyVersion("0.0.1.*")]
+-[assembly: AssemblyFileVersion("0.0.1.0")]
++// CH2PS4 reconstruction: retain the reference DLL assembly identity; fixed for deterministic compilation.
++[assembly: AssemblyVersion("0.0.1.38681")]
++[assembly: AssemblyFileVersion("0.0.1.1")]
++[assembly: AssemblyInformationalVersion("0.0.1-utf8-rebuild.1")]
+diff --git a/LibForge/LibForge/Util/BinReader.cs b/LibForge/LibForge/Util/BinReader.cs
+index 9ba60a6..2c3fd9d 100644
+--- a/LibForge/LibForge/Util/BinReader.cs
++++ b/LibForge/LibForge/Util/BinReader.cs
+@@ -9,6 +9,10 @@ namespace LibForge.Util
+ {
+   public class BinReader
+   {
++    // CH2PS4 UTF-8 reconstruction (2026-12-23): RBMid length-prefixed
++    // strings are UTF-8, with Windows-1252 fallback for legacy assets.
++    private static readonly Encoding StrictUtf8 = new UTF8Encoding(false, true);
++    private static readonly Encoding LegacyStringEncoding = Encoding.GetEncoding(1252);
+     protected Stream s;
+     public BinReader(Stream stream)
+     {
+@@ -111,7 +115,19 @@ namespace LibForge.Util
+     public short Short() => s.ReadInt16LE();
+     public ushort UShort() => s.ReadUInt16LE();
+     public byte Byte() => (byte)s.ReadByte();
+-    public string String() => s.ReadLengthPrefixedString(Encoding.UTF8);
++    public string String()
++    {
++      int length = s.ReadInt32LE();
++      byte[] bytes = s.ReadBytes(length);
++      try
++      {
++        return StrictUtf8.GetString(bytes);
++      }
++      catch (DecoderFallbackException)
++      {
++        return LegacyStringEncoding.GetString(bytes);
++      }
++    }
+     public string String(int length) => s.ReadFixedLengthNullTerminatedString(length);
+     public string FixedString(int length) => s.ReadFixedLengthString(length);
+     public string UE4String() => String(Int());

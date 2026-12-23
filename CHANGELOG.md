@@ -11,6 +11,10 @@
 - Standalone package generation passed 25/25 real LibOrbisPkg validations and reproduced the earlier package byte for byte.
 - GUI combined export, cancellation and physical PS4 compatibility remain pending.
 - Public source snapshot: GPL-3.0-only, third-party notices, and generated output/runtime exclusions.
+- Added reconstructed LibForge and MidiCS UTF-8 library source with upstream license notices, pinned revision/file provenance, patches, and standalone build/test script.
+- Windows .NET Framework 4.8 builds produced repeatable DLL hashes; 34/34 reference regression checks per implementation and six identical reference outputs including a real chart and the public API.
+- CH2PS4 A/B CLI integration confirmed all ten GP4 payload files identical, 25/25 package checks, and identical PKG SHA-256 after normalizing the GP4 creation timestamp.
+- No runtime binaries included; dependency redistribution audit and physical-console compatibility remain pending.
 
 # Changelog
 

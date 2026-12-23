@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Release</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{35112757-B174-4509-A73F-3166B251508C}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>Utf8Regression</AssemblyName>
+    <RootNamespace>Utf8Regression</RootNamespace>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+    <LangVersion>latest</LangVersion>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="MidiCS"><HintPath>$(TestDependencyDirectory)\MidiCS.dll</HintPath></Reference>
+    <Reference Include="LibForge"><HintPath>$(TestDependencyDirectory)\LibForge.dll</HintPath></Reference>
+    <Compile Include="Utf8Regression.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

@@ -1,0 +1,641 @@
+{
+  "format": 1,
+  "description": "Retrieved upstream library project files, verified against GitHub Git blob SHA-1 before patching. No binaries included.",
+  "repositories": {
+    "MidiCS": {
+      "repository": "https://github.com/maxton/MidiCS",
+      "commit": "d84cbe4c85f19b5aac2bf900ef595fbc8ef25cfc",
+      "files": [
+        {
+          "path": ".gitattributes",
+          "upstream_git_blob_sha1": "1ff0c423042b46cb1d617b81efb715defbe8054d",
+          "upstream_sha256": "45a7cbb7d9942ba7ffce0b20bc8dbe2d1196533bc6e4bd245871d77fb1eedfdc",
+          "rebuild_sha256": "45a7cbb7d9942ba7ffce0b20bc8dbe2d1196533bc6e4bd245871d77fb1eedfdc",
+          "modified": false
+        },
+        {
+          "path": ".gitignore",
+          "upstream_git_blob_sha1": "b06e864a31d9a809c20147bd0a5b22e90b5e7e4c",
+          "upstream_sha256": "bbf07391f29d151a3e0227e8458f716fca3e500172680b1724448d187d09ad7c",
+          "rebuild_sha256": "bbf07391f29d151a3e0227e8458f716fca3e500172680b1724448d187d09ad7c",
+          "modified": false
+        },
+        {
+          "path": "Events/MetaEvents.cs",
+          "upstream_git_blob_sha1": "1db3f5b69e1020e0bd2509c1979d9f3eff85c34c",
+          "upstream_sha256": "ba12e3fe0879f6be6fd30e0305fe56fec43aa75b6bea025996b8faf6528e1f7a",
+          "rebuild_sha256": "ba12e3fe0879f6be6fd30e0305fe56fec43aa75b6bea025996b8faf6528e1f7a",
+          "modified": false
+        },
+        {
+          "path": "Events/MidiEvents.cs",
+          "upstream_git_blob_sha1": "5b6a0a42986ba2fc5c27a5155077d20f1c35322d",
+          "upstream_sha256": "7536d682f64a5761810dc52e30b75b139a3faeade250823f3bd3082c5291a83e",
+          "rebuild_sha256": "7536d682f64a5761810dc52e30b75b139a3faeade250823f3bd3082c5291a83e",
+          "modified": false
+        },
+        {
+          "path": "Events/SysexEvents.cs",
+          "upstream_git_blob_sha1": "52d47327384f36e92f9b2f4be4f05210a85ee303",
+          "upstream_sha256": "38421d870939258caf51695d35ec41f62814b5f67c35cd124d245370a2db0f89",
+          "rebuild_sha256": "38421d870939258caf51695d35ec41f62814b5f67c35cd124d245370a2db0f89",
+          "modified": false
+        },
+        {
+          "path": "LICENSE",
+          "upstream_git_blob_sha1": "341c30bda4457610db4829294e5d7e526d4c835b",
+          "upstream_sha256": "97628afebc60f026f5c2b25d7491c46a5c4ee61f693e7cfa07fbd2c03605979b",
+          "rebuild_sha256": "97628afebc60f026f5c2b25d7491c46a5c4ee61f693e7cfa07fbd2c03605979b",
+          "modified": false
+        },
+        {
+          "path": "MidiCS.csproj",
+          "upstream_git_blob_sha1": "8682f96e2b711657a81fe71538de2d1f180d2337",
+          "upstream_sha256": "a5edaf72d53e45f4c1705b22bb53f020eaa7dc52d2b6548c8c5196a88ffce82c",
+          "rebuild_sha256": "a5edaf72d53e45f4c1705b22bb53f020eaa7dc52d2b6548c8c5196a88ffce82c",
+          "modified": false
+        },
+        {
+          "path": "MidiCS.licenseheader",
+          "upstream_git_blob_sha1": "2ff4f4372fb082e858943458ba630e5f6cc47acd",
+          "upstream_sha256": "e020294199d5773d883119789f0b0e1f484664db1cee8da1f5ac91d27e99cf0e",
+          "rebuild_sha256": "e020294199d5773d883119789f0b0e1f484664db1cee8da1f5ac91d27e99cf0e",
+          "modified": false
+        },
+        {
+          "path": "MidiFile.cs",
+          "upstream_git_blob_sha1": "22d3ebd7ea01b3868ec17191f9c0ea25ca50c17d",
+          "upstream_sha256": "3d78b6fb252343bd29d79ac7684e807cc1d259d99957842860b3110709ec44e2",
+          "rebuild_sha256": "3d78b6fb252343bd29d79ac7684e807cc1d259d99957842860b3110709ec44e2",
+          "modified": false
+        },
+        {
+          "path": "MidiFileReader.cs",
+          "upstream_git_blob_sha1": "6276e985cbf16ea8dadb92247cf42b048d351b60",
+          "upstream_sha256": "f22a5d114487446bb18d244cf29371787c1469af1f616c6b0519c3f8efb27a46",
+          "rebuild_sha256": "c6855a5b72bed7cdf002b9168fff1897340f58a10f6a48edc89824d844d7142f",
+          "modified": true
+        },
+        {
+          "path": "MidiFileWriter.cs",
+          "upstream_git_blob_sha1": "dc4dac5c05bda85009cda7d50eefa7c5d4cf89da",
+          "upstream_sha256": "7bda892264376e43fcb6400da3c602f02cef56606edd27e2bfa93dae40e0a42e",
+          "rebuild_sha256": "bc66ba08c30dc20869125d3141f45f9b427e3fe9106dc568ba18bd346705d0c4",
+          "modified": true
+        },
+        {
+          "path": "MidiMessage.cs",
+          "upstream_git_blob_sha1": "d8b82588cb79134471bcf06a5e0b2d2db5567f7c",
+          "upstream_sha256": "3407aad829c2147a5aaaed4b660f48a0a709b3696650b71e42eb66af7a99f491",
+          "rebuild_sha256": "3407aad829c2147a5aaaed4b660f48a0a709b3696650b71e42eb66af7a99f491",
+          "modified": false
+        },
+        {
+          "path": "MidiTrack.cs",
+          "upstream_git_blob_sha1": "c03fde43e1a4aeda63e2203de3f928ee8aab0a0d",
+          "upstream_sha256": "c61da5d37b58a44fa169612ab40cec2f437d3e628f7e5a9a4cb7db9822192683",
+          "rebuild_sha256": "c61da5d37b58a44fa169612ab40cec2f437d3e628f7e5a9a4cb7db9822192683",
+          "modified": false
+        },
+        {
+          "path": "Properties/AssemblyInfo.cs",
+          "upstream_git_blob_sha1": "0690f98bb9ab1bbde54198ad270eaeb65d2e127a",
+          "upstream_sha256": "5512e825dcdcc2fd757026c961c563e2d182789bb8229f0678ae6f693c0db770",
+          "rebuild_sha256": "131e708571bf33a52367619455ebfd13ed0bddb3a7f1842d5619f8009142e56c",
+          "modified": true
+        },
+        {
+          "path": "README.md",
+          "upstream_git_blob_sha1": "de8a422725827f84244bfb5f9bdf94ab9366a6a0",
+          "upstream_sha256": "02d366dcf81a7e1396932ac989ab57d1969f4f2c157ddb2ae891e4ffb2b40c6c",
+          "rebuild_sha256": "02d366dcf81a7e1396932ac989ab57d1969f4f2c157ddb2ae891e4ffb2b40c6c",
+          "modified": false
+        },
+        {
+          "path": "StreamExtensions.cs",
+          "upstream_git_blob_sha1": "c8f5184a1d2cc9afaa908ffb1baff77991a502d0",
+          "upstream_sha256": "03c778f53585129884dd93a204e03bd056879bbf5564cbd6dee62d574d650fa7",
+          "rebuild_sha256": "03c778f53585129884dd93a204e03bd056879bbf5564cbd6dee62d574d650fa7",
+          "modified": false
+        }
+      ]
+    },
+    "LibForge": {
+      "repository": "https://github.com/maxton/LibForge",
+      "commit": "371eb9141192f625fbb85326f2f9b0865429d68d",
+      "files": [
+        {
+          "path": ".gitattributes",
+          "upstream_git_blob_sha1": "f587cea77124cf20311ca1e5867300e87676f5ca",
+          "upstream_sha256": "4f30f6d712afaa7284f56206db9ab39d589e84cd4fbcea0231533ab6f5ba662d",
+          "rebuild_sha256": "4f30f6d712afaa7284f56206db9ab39d589e84cd4fbcea0231533ab6f5ba662d",
+          "modified": false
+        },
+        {
+          "path": ".gitignore",
+          "upstream_git_blob_sha1": "3c4efe206bd0e7230ad0ae8396a3c883c8207906",
+          "upstream_sha256": "6c52747fde802e573c5c54ac4c3379ea71c527b632afab0027a71a0fc64bea2a",
+          "rebuild_sha256": "6c52747fde802e573c5c54ac4c3379ea71c527b632afab0027a71a0fc64bea2a",
+          "modified": false
+        },
+        {
+          "path": ".gitmodules",
+          "upstream_git_blob_sha1": "acd3e9ae67da2c6e50f1475817dc494289c6ec78",
+          "upstream_sha256": "24aeb0f7e83a379860d56dc5a33a77c30affc8efcc85265e30a0dc2ded6f8578",
+          "rebuild_sha256": "24aeb0f7e83a379860d56dc5a33a77c30affc8efcc85265e30a0dc2ded6f8578",
+          "modified": false
+        },
+        {
+          "path": "Dependencies/LICENSE",
+          "upstream_git_blob_sha1": "341c30bda4457610db4829294e5d7e526d4c835b",
+          "upstream_sha256": "97628afebc60f026f5c2b25d7491c46a5c4ee61f693e7cfa07fbd2c03605979b",
+          "rebuild_sha256": "97628afebc60f026f5c2b25d7491c46a5c4ee61f693e7cfa07fbd2c03605979b",
+          "modified": false
+        },
+        {
+          "path": "LICENSE.txt",
+          "upstream_git_blob_sha1": "02bbb60bc49afc2d6a1bedf96288eab236d80fbd",
+          "upstream_sha256": "ea8af5e789cb2d4e9b10bce3874982ade163b749b6bfbdb32e2df21c4d106de1",
+          "rebuild_sha256": "ea8af5e789cb2d4e9b10bce3874982ade163b749b6bfbdb32e2df21c4d106de1",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Ark/Archive.cs",
+          "upstream_git_blob_sha1": "7a4b892e13650ddb4330f120745d93f968c0b4de",
+          "upstream_sha256": "b3b4da20b80ebcca66ceec4d863a00c2117fbf7cc3bf420fa06893dae63a0462",
+          "rebuild_sha256": "b3b4da20b80ebcca66ceec4d863a00c2117fbf7cc3bf420fa06893dae63a0462",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Ark/ArkBuilder.cs",
+          "upstream_git_blob_sha1": "1b72555777d2ad53ad3295abc21c8a8381271314",
+          "upstream_sha256": "0a2cd786439b9d22c0f9b4db4a0f79d1f808daa3ee0c5b423ab0b60b30eee780",
+          "rebuild_sha256": "0a2cd786439b9d22c0f9b4db4a0f79d1f808daa3ee0c5b423ab0b60b30eee780",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Ark/FileEntry.cs",
+          "upstream_git_blob_sha1": "e326591813f37c1a759ded2e38e7e2f9f8d4b21a",
+          "upstream_sha256": "6d759495a01d759133943d926b2d00ae84d62ddcf21e2f4b3828b7e704c13a8a",
+          "rebuild_sha256": "6d759495a01d759133943d926b2d00ae84d62ddcf21e2f4b3828b7e704c13a8a",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Ark/Hash.cs",
+          "upstream_git_blob_sha1": "07055b4a43f1e713fceea9ff1fc7d643c62a5486",
+          "upstream_sha256": "7f2cff125274938f3e40d7cba5e13d778f8f4a78b53d809daa9035bf4e892992",
+          "rebuild_sha256": "7f2cff125274938f3e40d7cba5e13d778f8f4a78b53d809daa9035bf4e892992",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/CSV/CsvData.cs",
+          "upstream_git_blob_sha1": "ec7563c0c3a375502a2e8a3d0a704bd8ad42d47b",
+          "upstream_sha256": "3254533d433aec48fa882079d1c3ad12d6dc18712ea681e3d957a6ee4cb83608",
+          "rebuild_sha256": "3254533d433aec48fa882079d1c3ad12d6dc18712ea681e3d957a6ee4cb83608",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/DLCSong.cs",
+          "upstream_git_blob_sha1": "976ba7ac4179d21e0637d822c7416281ebe03230",
+          "upstream_sha256": "89189bd16d4e0cc7c46effa9205505b547076d77005788d4dd7d484d997b213d",
+          "rebuild_sha256": "89189bd16d4e0cc7c46effa9205505b547076d77005788d4dd7d484d997b213d",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Engine/Component.cs",
+          "upstream_git_blob_sha1": "896fcd39d32a1bd4b05c737a95b8b49d3af55396",
+          "upstream_sha256": "49b4f3ff8422c0e2feb704891dcd4b32bc168b3b4a989755d01de1ddcd71cbfa",
+          "rebuild_sha256": "49b4f3ff8422c0e2feb704891dcd4b32bc168b3b4a989755d01de1ddcd71cbfa",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Engine/DataTypes.cs",
+          "upstream_git_blob_sha1": "ce86f7abc880cf4c2ce7ea38bc965a9153e6dc42",
+          "upstream_sha256": "dc0a0370d741802fae447f70549283687bc0d7dd37114664118f0ff4f03cc34f",
+          "rebuild_sha256": "dc0a0370d741802fae447f70549283687bc0d7dd37114664118f0ff4f03cc34f",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Engine/Entity.cs",
+          "upstream_git_blob_sha1": "ee3d8e57dbc4e1e3a8e7fbd3bdf8febbc234b9fc",
+          "upstream_sha256": "f6d004b417cd4f49f0d57438fcec94df28a7931d2c04283ff263946d25bd7a74",
+          "rebuild_sha256": "f6d004b417cd4f49f0d57438fcec94df28a7931d2c04283ff263946d25bd7a74",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Engine/EntityResource.cs",
+          "upstream_git_blob_sha1": "93943c9f0b76a169ec3f6c33cffde9444a3299c0",
+          "upstream_sha256": "644ee3174f5b556d699f8c71b80fc1de0228e212c39d1b7cd2677e5a1b37f50d",
+          "rebuild_sha256": "644ee3174f5b556d699f8c71b80fc1de0228e212c39d1b7cd2677e5a1b37f50d",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Engine/GameObject.cs",
+          "upstream_git_blob_sha1": "b01a9bee5f1b81bb7ddd178ce59746d3c74b3196",
+          "upstream_sha256": "8ca58b6c9ae2a31006fc5cb60909eb6a369776cc9cc1619e2c085197b563212c",
+          "rebuild_sha256": "8ca58b6c9ae2a31006fc5cb60909eb6a369776cc9cc1619e2c085197b563212c",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Engine/Resource.cs",
+          "upstream_git_blob_sha1": "0e4e7d163fe1dd74a9614ce2d6f10fcd802644a9",
+          "upstream_sha256": "8cdc9f8fd3752e5c01e0778a75642bb75f163836df1fd9629194045ec689758f",
+          "rebuild_sha256": "8cdc9f8fd3752e5c01e0778a75642bb75f163836df1fd9629194045ec689758f",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Extensions/StreamExtensions.cs",
+          "upstream_git_blob_sha1": "fcd0331a9b931ec28adcfba21c97a7e6a23e0fea",
+          "upstream_sha256": "cd11835a37202a31cde6e9205bbee80ae241a068534f0e316b59fab01a5a3e04",
+          "rebuild_sha256": "cd11835a37202a31cde6e9205bbee80ae241a068534f0e316b59fab01a5a3e04",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Fuser/FuserAsset.cs",
+          "upstream_git_blob_sha1": "5c6696458857ba59be4bae1b4f4f2f10164436cd",
+          "upstream_sha256": "aae272bf7e3e75e4c0e0049a8f0bb887f079a5e21879d605ef81d440e81676ed",
+          "rebuild_sha256": "aae272bf7e3e75e4c0e0049a8f0bb887f079a5e21879d605ef81d440e81676ed",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Fuser/FusionPatch.cs",
+          "upstream_git_blob_sha1": "6f302652806fda4c0b82607622e35f7d5e6971b3",
+          "upstream_sha256": "2fa82f3fcb0dd62deefaea2b00619fc52a796a14dfb8e35ceb290fb16bbfa0eb",
+          "rebuild_sha256": "2fa82f3fcb0dd62deefaea2b00619fc52a796a14dfb8e35ceb290fb16bbfa0eb",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Fuser/FusionPatchResource.cs",
+          "upstream_git_blob_sha1": "eecf73d6b2eff76a4a98582e6ee35c85215e4e76",
+          "upstream_sha256": "c380d3e44fd4993e026a317b3e415d840c28420ef6955e0ff61fbe4d5a03022f",
+          "rebuild_sha256": "c380d3e44fd4993e026a317b3e415d840c28420ef6955e0ff61fbe4d5a03022f",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Fuser/MidiFileResource.cs",
+          "upstream_git_blob_sha1": "78f041a726122136da139a9464746e6792702cd6",
+          "upstream_sha256": "584e34afeb8d7ae55d9c94b90b4e681b38f5f14bb90a9acd8f99659433d70a23",
+          "rebuild_sha256": "584e34afeb8d7ae55d9c94b90b4e681b38f5f14bb90a9acd8f99659433d70a23",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Fuser/MidiMusicResource.cs",
+          "upstream_git_blob_sha1": "95b0de6e336247e540e5e3ce83cea413e0db31eb",
+          "upstream_sha256": "2c64cb4cae793c29ad6f547dd93add2c77abdf70a13f8ee4cd324c08578ff9d0",
+          "rebuild_sha256": "2c64cb4cae793c29ad6f547dd93add2c77abdf70a13f8ee4cd324c08578ff9d0",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Fuser/MoggSampleResource.cs",
+          "upstream_git_blob_sha1": "1968adeb0cb4c8b4868cf0d7f5f2e8fd61964547",
+          "upstream_sha256": "4b2e9c181067b89b050b425f460e50cf83186958e65944c540b0be8f663cc001",
+          "rebuild_sha256": "4b2e9c181067b89b050b425f460e50cf83186958e65944c540b0be8f663cc001",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Fuser/ResourceFile.cs",
+          "upstream_git_blob_sha1": "a6b612c7a28c75c764f059c0e7f476842217921f",
+          "upstream_sha256": "31c327e5f0fe0f2a679e19afa237d43be2f367aa6a03b0059f4070b515312003",
+          "rebuild_sha256": "31c327e5f0fe0f2a679e19afa237d43be2f367aa6a03b0059f4070b515312003",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Fuser/UnknownResource.cs",
+          "upstream_git_blob_sha1": "55f9f74eed53c7629f09d161d613e6a8e32f4208",
+          "upstream_sha256": "504caa3d861dc1187f57d43a56ed57251b41de0036a3c09a60f18b3c5e35d0f2",
+          "rebuild_sha256": "504caa3d861dc1187f57d43a56ed57251b41de0036a3c09a60f18b3c5e35d0f2",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/LibForge.csproj",
+          "upstream_git_blob_sha1": "fedf575240959e1b6e50a6b22d67354fd8c780de",
+          "upstream_sha256": "5a722f42ec687aa8e843b267299c8bffad5d350edd003999372b137ef59a9471",
+          "rebuild_sha256": "07425342227e2edf38eb789e667fa259a1dc93acf2c27b9ba8f094f94602cd5a",
+          "modified": true
+        },
+        {
+          "path": "LibForge/LibForge/Lipsync/FrameGroup.cs",
+          "upstream_git_blob_sha1": "b01f093d41da9204f7513384329a06774f9d2f09",
+          "upstream_sha256": "311e9add89e79a97f7c1ab3d66985ca052fcdf8c45c953ecf596013ad13414ca",
+          "rebuild_sha256": "311e9add89e79a97f7c1ab3d66985ca052fcdf8c45c953ecf596013ad13414ca",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Lipsync/KeyFrame.cs",
+          "upstream_git_blob_sha1": "0097658a9aa71af454c1526b81d917bdbc0ccb97",
+          "upstream_sha256": "86ac8e83f49ff2750ece392c47ed4fba41d89fc3f896a7971414bed34b1f5ac7",
+          "rebuild_sha256": "86ac8e83f49ff2750ece392c47ed4fba41d89fc3f896a7971414bed34b1f5ac7",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Lipsync/Lipsync.cs",
+          "upstream_git_blob_sha1": "466b43d8dc07e22ddf5602fa6c6de887d4bf1186",
+          "upstream_sha256": "78c9a19a63084a37645b40aad571b1e9f655d27292f41d3f0013b635a7a0b6b2",
+          "rebuild_sha256": "78c9a19a63084a37645b40aad571b1e9f655d27292f41d3f0013b635a7a0b6b2",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Lipsync/LipsyncConverter.cs",
+          "upstream_git_blob_sha1": "fd31d47f26e2189453a5c855e662955fb94cf02c",
+          "upstream_sha256": "608331709cfe32e2aa5d48ed97820179f9bfd36d355783652fa188dc2e748183",
+          "rebuild_sha256": "608331709cfe32e2aa5d48ed97820179f9bfd36d355783652fa188dc2e748183",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Lipsync/LipsyncReader.cs",
+          "upstream_git_blob_sha1": "329500e6f22493425c149ee1b08a8b4eb92e0888",
+          "upstream_sha256": "458b4cd9f6ceb5c9de470865d7e9571ed63566aa4d071587d7b8c484b08b7305",
+          "rebuild_sha256": "458b4cd9f6ceb5c9de470865d7e9571ed63566aa4d071587d7b8c484b08b7305",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Lipsync/LipsyncWriter.cs",
+          "upstream_git_blob_sha1": "aa82daa5606d9c48af1ec09ce75db5a39181b5d9",
+          "upstream_sha256": "0b910bd93634c1ff37379e561ffb45df17ce13be01fd73ef333fd35aeaa2eee5",
+          "rebuild_sha256": "0b910bd93634c1ff37379e561ffb45df17ce13be01fd73ef333fd35aeaa2eee5",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Lipsync/VisemeEvent.cs",
+          "upstream_git_blob_sha1": "fd2e6780c97a60385835e354aab8fdc3c2177df1",
+          "upstream_sha256": "ad603ca3965383395c2a1526d4f8ca1c337469e4a95fa8a60dff879f40a54a23",
+          "rebuild_sha256": "ad603ca3965383395c2a1526d4f8ca1c337469e4a95fa8a60dff879f40a54a23",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Mesh/HxMesh.cs",
+          "upstream_git_blob_sha1": "f78b933ee39396419dbc78c7e5ed4ddd562fa0b2",
+          "upstream_sha256": "59d488dc81af53de7713a47c7f2f17367f898e5bb066806760b2f5d5d2b1b6a2",
+          "rebuild_sha256": "59d488dc81af53de7713a47c7f2f17367f898e5bb066806760b2f5d5d2b1b6a2",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Mesh/HxMeshConverter.cs",
+          "upstream_git_blob_sha1": "b6faadd34220fb309bdc92e632d1e007ceef31e1",
+          "upstream_sha256": "50203926edd4137b17befd7876ac99747e3cfd60960566527b91641212906229",
+          "rebuild_sha256": "50203926edd4137b17befd7876ac99747e3cfd60960566527b91641212906229",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Mesh/HxMeshReader.cs",
+          "upstream_git_blob_sha1": "46b4d4e3f717503b2557da051b57ca3160be3f63",
+          "upstream_sha256": "26e1b64e1ddcf94305443d8c37b205b84bfa1de60e6a249742226ef1bf0ea0d4",
+          "rebuild_sha256": "26e1b64e1ddcf94305443d8c37b205b84bfa1de60e6a249742226ef1bf0ea0d4",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Mesh/HxMeshWriter.cs",
+          "upstream_git_blob_sha1": "510d29e5a2a9b6b03e314166acf42710200eb0bc",
+          "upstream_sha256": "a40efa727a36345dc805b7102811c4daa331059be7d86533c2b7b5d3f5db3608",
+          "rebuild_sha256": "a40efa727a36345dc805b7102811c4daa331059be7d86533c2b7b5d3f5db3608",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Meta.cs",
+          "upstream_git_blob_sha1": "809e5665598cf31a1a182aed6fa6c15e98873fa0",
+          "upstream_sha256": "2b41c7fc5f4f0124d28f885fab6cd4f34aed5befeddff0f78a1dd585b3a4357b",
+          "rebuild_sha256": "2b41c7fc5f4f0124d28f885fab6cd4f34aed5befeddff0f78a1dd585b3a4357b",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Midi/MidiFileResource.cs",
+          "upstream_git_blob_sha1": "29bc3987e7aeb705a7748d07a3d9b04fc822bbb4",
+          "upstream_sha256": "40b98b04ec369112ef2fb577bf2306595110179af478c1a3c7f3f52ae276ddf2",
+          "rebuild_sha256": "40b98b04ec369112ef2fb577bf2306595110179af478c1a3c7f3f52ae276ddf2",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Midi/MidiFileResourceReader.cs",
+          "upstream_git_blob_sha1": "d5fd40777aee2771c0babaf8cd4b39920d2fc645",
+          "upstream_sha256": "78301deabb6ec3fdf72eeef28e5e063b958d3769a11b7077829ed7f866af238d",
+          "rebuild_sha256": "78301deabb6ec3fdf72eeef28e5e063b958d3769a11b7077829ed7f866af238d",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Midi/MidiFileResourceWriter.cs",
+          "upstream_git_blob_sha1": "25190675d9cbf3f2ac81fa61285de610914ba298",
+          "upstream_sha256": "2f503e5fffbd453ec142e2a399fe12c03ca70d4833fb4599597c821d41aaa0ad",
+          "rebuild_sha256": "2f503e5fffbd453ec142e2a399fe12c03ca70d4833fb4599597c821d41aaa0ad",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Midi/MidiHelper.cs",
+          "upstream_git_blob_sha1": "30d30c3ca4e51950b13a0f0f572dd8c22c1354ce",
+          "upstream_sha256": "007ea7d9240cb9ec04a099012a9eade407ce0120f3d5aa83ee11e14311a3431c",
+          "rebuild_sha256": "007ea7d9240cb9ec04a099012a9eade407ce0120f3d5aa83ee11e14311a3431c",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Midi/RBMid.cs",
+          "upstream_git_blob_sha1": "e00ff539017fb4ce0bb7a06823a176b7768c7cfa",
+          "upstream_sha256": "1736425b1aa455fe7b04d6616c21d5dca822c8f6406990900ba36772a52e6c11",
+          "rebuild_sha256": "1736425b1aa455fe7b04d6616c21d5dca822c8f6406990900ba36772a52e6c11",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Midi/RBMidConverter.cs",
+          "upstream_git_blob_sha1": "f0441c5d1daf712b3d09cfc3116510f015e7cdb9",
+          "upstream_sha256": "dd578be1060fc17c4a7266de205907b49f474853a234544102562c841b73a76d",
+          "rebuild_sha256": "dd578be1060fc17c4a7266de205907b49f474853a234544102562c841b73a76d",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Midi/RBMidReader.cs",
+          "upstream_git_blob_sha1": "779419145fd779c42ee3160b01a696059395cd70",
+          "upstream_sha256": "3143e423a21784e0c30ed46f4bf2f278b8379488a85961cfa8c3b19d36c41638",
+          "rebuild_sha256": "3143e423a21784e0c30ed46f4bf2f278b8379488a85961cfa8c3b19d36c41638",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Midi/RBMidWriter.cs",
+          "upstream_git_blob_sha1": "69effda5ec2d2a477c3d5c016d3ccde21dae6081",
+          "upstream_sha256": "6b4017ff0681c672a4fd2703a0fd6bdf75d1a1c96570a733fab8bd5d74dfac38",
+          "rebuild_sha256": "6b4017ff0681c672a4fd2703a0fd6bdf75d1a1c96570a733fab8bd5d74dfac38",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Milo/BlockStructure.cs",
+          "upstream_git_blob_sha1": "428161839657e7b6b7ae2557bc5e06d6ed2b7c76",
+          "upstream_sha256": "055385f21dba9422359ee99031cc834cb7dcbce3cdddc315286352810f4f51e9",
+          "rebuild_sha256": "055385f21dba9422359ee99031cc834cb7dcbce3cdddc315286352810f4f51e9",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Milo/CharLipSync.cs",
+          "upstream_git_blob_sha1": "f7c501e9da9b20012bf61c57576557fe9e192736",
+          "upstream_sha256": "cfa6c6726de8ac3250f5cfc2e112c248c180673ea697e61dd548fa5a1064bd42",
+          "rebuild_sha256": "cfa6c6726de8ac3250f5cfc2e112c248c180673ea697e61dd548fa5a1064bd42",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Milo/IMiloEntry.cs",
+          "upstream_git_blob_sha1": "138e2d1608127b1bd49b3cb0a1a019cbc3801fb7",
+          "upstream_sha256": "43dcf9defce4ecc14abb54f0caa5366c5184777cbb5404ec3b7fd1c546129e08",
+          "rebuild_sha256": "43dcf9defce4ecc14abb54f0caa5366c5184777cbb5404ec3b7fd1c546129e08",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Milo/MiloFile.cs",
+          "upstream_git_blob_sha1": "49db3ad650908d7f378cab2b8afd22e5da520803",
+          "upstream_sha256": "01c8a9da48f74ad6dcfe7903c7d1e48bec52dc6652dc29328066d2b9b9f184a9",
+          "rebuild_sha256": "01c8a9da48f74ad6dcfe7903c7d1e48bec52dc6652dc29328066d2b9b9f184a9",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Properties/AssemblyInfo.cs",
+          "upstream_git_blob_sha1": "9700c69d23cd15b190eeb99020317eb5ebfb5fd9",
+          "upstream_sha256": "135259c3f1f36e1926ec0b8a9617d2a717b11b2ca175b890b87fdd1738c0f5e8",
+          "rebuild_sha256": "563ee0ef739c7374c8015ab1bbe1e59fcdea451bfd9d65598bd71dab377ef7d3",
+          "modified": true
+        },
+        {
+          "path": "LibForge/LibForge/RBSong/PropAnimResource.cs",
+          "upstream_git_blob_sha1": "e82a26139a37dc6db52c1a1256d79abae1fddcdd",
+          "upstream_sha256": "799f8050f290e5a91fb102c7e1ef68f156648a104accfc6341599037873bf6bd",
+          "rebuild_sha256": "799f8050f290e5a91fb102c7e1ef68f156648a104accfc6341599037873bf6bd",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/RBSong/RBSongConverter.cs",
+          "upstream_git_blob_sha1": "6e28bcac878b7f2dc50334860953fe0c3f14081b",
+          "upstream_sha256": "f5cc36d49fef7be11969c7d7a6be6d793daea72173977b62e2c0a7b6b6a5e1e4",
+          "rebuild_sha256": "f5cc36d49fef7be11969c7d7a6be6d793daea72173977b62e2c0a7b6b6a5e1e4",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/RBSong/RBSongResource.cs",
+          "upstream_git_blob_sha1": "70366c47bc1c0067d7b1ca33302ecb1d0b3c3827",
+          "upstream_sha256": "df453cb16f217cf20422ee0c81ebb0625bd15824e11ace55b7f7791da211fe87",
+          "rebuild_sha256": "df453cb16f217cf20422ee0c81ebb0625bd15824e11ace55b7f7791da211fe87",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/RBSong/RBSongResourceWriter.cs",
+          "upstream_git_blob_sha1": "fa66c0b9176fce8451c689fe3848bea9c9edef36",
+          "upstream_sha256": "8f793111041ec4e9921c3d02d467c23ebc2b3f993a394b3ba0af3c1842d39758",
+          "rebuild_sha256": "8f793111041ec4e9921c3d02d467c23ebc2b3f993a394b3ba0af3c1842d39758",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/SongData/SongData.cs",
+          "upstream_git_blob_sha1": "2cbaa94ef8688c5c19f9aea9b329de7df05a6b37",
+          "upstream_sha256": "eb0d1925be050e24272e8c75eeee76f9f9997a650cd0c4824df3c09dce2949d4",
+          "rebuild_sha256": "eb0d1925be050e24272e8c75eeee76f9f9997a650cd0c4824df3c09dce2949d4",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/SongData/SongDataConverter.cs",
+          "upstream_git_blob_sha1": "5e14c02ec830c86a32fc8bd3af1b444e997cf51b",
+          "upstream_sha256": "290a6cfea312063ebe7d3e9cc31ddc1f7f54778b45a5217c510d2ac0351b10f4",
+          "rebuild_sha256": "290a6cfea312063ebe7d3e9cc31ddc1f7f54778b45a5217c510d2ac0351b10f4",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/SongData/SongDataReader.cs",
+          "upstream_git_blob_sha1": "8e6821f7d4af868427999216fee170912d6b1a5e",
+          "upstream_sha256": "3458a78f315433a13dac061a366cbca945b83bdbb4827c73793c47fda2243a34",
+          "rebuild_sha256": "3458a78f315433a13dac061a366cbca945b83bdbb4827c73793c47fda2243a34",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/SongData/SongDataWriter.cs",
+          "upstream_git_blob_sha1": "31a15085272291ed67ef70376fd88e1b86f37da4",
+          "upstream_sha256": "42eade72a2b49f0891d5efa88a435844abcffcf52a63e023644f266dcd1e594b",
+          "rebuild_sha256": "42eade72a2b49f0891d5efa88a435844abcffcf52a63e023644f266dcd1e594b",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Texture/Texture.cs",
+          "upstream_git_blob_sha1": "35693463375e13f9ed879200d064b62735402a56",
+          "upstream_sha256": "98f18448f1cfc3ece316bcb1ed98554382d6335787f8280c4910fc85216f7ee7",
+          "rebuild_sha256": "98f18448f1cfc3ece316bcb1ed98554382d6335787f8280c4910fc85216f7ee7",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Texture/TextureConverter.cs",
+          "upstream_git_blob_sha1": "85a4cd301ba744abf2301b8899b76269a2af129e",
+          "upstream_sha256": "4e97001bf3d5e4ebc55009ca568ca66fdc9faac7d264b6c46b89e3fe0eaf3847",
+          "rebuild_sha256": "4e97001bf3d5e4ebc55009ca568ca66fdc9faac7d264b6c46b89e3fe0eaf3847",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Texture/TextureReader.cs",
+          "upstream_git_blob_sha1": "a15d4ecf17a21b673e1c7e7de083cd70da83816a",
+          "upstream_sha256": "1bceb25331692e010176aaf7c169f92ac35ed713d5dce71d9eb241b33e9918c8",
+          "rebuild_sha256": "1bceb25331692e010176aaf7c169f92ac35ed713d5dce71d9eb241b33e9918c8",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Texture/TextureWriter.cs",
+          "upstream_git_blob_sha1": "c7e69dd8f1acfac57b0c0f24bab1aad3d93889a3",
+          "upstream_sha256": "496f8e1d1f7d58151db6df2a7681b15d6c949bcb602c76285f375e88d758e5e5",
+          "rebuild_sha256": "496f8e1d1f7d58151db6df2a7681b15d6c949bcb602c76285f375e88d758e5e5",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Util/BinReader.cs",
+          "upstream_git_blob_sha1": "9ba60a613d428a3757120e5ea5ecf2f215643835",
+          "upstream_sha256": "cb2546974dfacdfb8f2a7a6ca51b25e0d0c9c70388eef0c8064b864959e8d78d",
+          "rebuild_sha256": "126076628336ee3114bb958c0dda472f642e62e76fd4e82e2f30787acc9bbdfa",
+          "modified": true
+        },
+        {
+          "path": "LibForge/LibForge/Util/BinWriter.cs",
+          "upstream_git_blob_sha1": "eb48dfd909100223b32b9774f7a45a20b618827d",
+          "upstream_sha256": "dcde2d2b57bcf1f8e5739a0feb98119c215b06a3750ee3f883691c697bfc415a",
+          "rebuild_sha256": "dcde2d2b57bcf1f8e5739a0feb98119c215b06a3750ee3f883691c697bfc415a",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Util/EncryptedReadStream.cs",
+          "upstream_git_blob_sha1": "33ae6a23e8e90577766dfe1e090a2737375aff59",
+          "upstream_sha256": "54a3ec01fc78a89706dff6ec89459b2d1d6519082ba0d615d5866b30b10f8247",
+          "rebuild_sha256": "54a3ec01fc78a89706dff6ec89459b2d1d6519082ba0d615d5866b30b10f8247",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Util/EncryptedWriteStream.cs",
+          "upstream_git_blob_sha1": "4574af82dcbe46a53e3ed10c095a7123e6dd002d",
+          "upstream_sha256": "b366db06a6385996709252bb0966aa33cba70aa657a8fb33f1948bb6d3ed0adc",
+          "rebuild_sha256": "b366db06a6385996709252bb0966aa33cba70aa657a8fb33f1948bb6d3ed0adc",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Util/IDataSerializable.cs",
+          "upstream_git_blob_sha1": "5d0c013fdf61c3a785f6317dde7b06a1d4a9d632",
+          "upstream_sha256": "ecee1c9c7c4c002d2e72e10d64abd74fc02c2e9475b79bd487e3855a1bb1e63e",
+          "rebuild_sha256": "ecee1c9c7c4c002d2e72e10d64abd74fc02c2e9475b79bd487e3855a1bb1e63e",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Util/PkgCreator.cs",
+          "upstream_git_blob_sha1": "95edb4f914d2e7564a38619700b14fadc1acfdeb",
+          "upstream_sha256": "4f9d172d1aa805168684488ccd26337e525cdebe359ade8f55086e6fdb1860c2",
+          "rebuild_sha256": "4f9d172d1aa805168684488ccd26337e525cdebe359ade8f55086e6fdb1860c2",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Util/ReaderBase.cs",
+          "upstream_git_blob_sha1": "208ad1649c3e5fb82e9710ffc89b0aa15a061f47",
+          "upstream_sha256": "4f6fde8df56fc1fb680f7ae71684a777feda93cf0a5fab005f04d1343bf39294",
+          "rebuild_sha256": "4f6fde8df56fc1fb680f7ae71684a777feda93cf0a5fab005f04d1343bf39294",
+          "modified": false
+        },
+        {
+          "path": "LibForge/LibForge/Util/WriterBase.cs",
+          "upstream_git_blob_sha1": "ed86937e453ab95f22fdb2416c46a60451f6a3ed",
+          "upstream_sha256": "d6a7e714caed5e7e1d35898810d828711f66b39f0893bce5edf5173b155883f4",
+          "rebuild_sha256": "d6a7e714caed5e7e1d35898810d828711f66b39f0893bce5edf5173b155883f4",
+          "modified": false
+        },
+        {
+          "path": "README.md",
+          "upstream_git_blob_sha1": "5d934bb7241a1b1d198618339e20a5ace7b3c679",
+          "upstream_sha256": "530b6de011da7b71373c1c38a94def0715176b80c48067bb6e3b424dce6972b9",
+          "rebuild_sha256": "530b6de011da7b71373c1c38a94def0715176b80c48067bb6e3b424dce6972b9",
+          "modified": false
+        }
+      ]
+    }
+  }
+}

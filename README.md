@@ -201,6 +201,10 @@ powershell -NoProfile -ExecutionPolicy Bypass -File ".\build-windows.ps1" -Offli
 
 Ensure that the destination does not already exist before running the build.
 
+### Rebuilding the UTF-8 conversion libraries
+
+The reconstructed LibForge and MidiCS source, patches, upstream revision records, licenses and regression tests are included under [`third-party/`](third-party/). Their private Windows build is separate from the main CH2PS4 build; it requires compatible local dependency DLLs and .NET Framework 4.8 build tools. See [build instructions](third-party/UTF8-REBUILD.md) and the [validation record](third-party/UTF8-VALIDATION.md). No third-party runtime binaries are included in this repository.
+
 ## Project structure
 
 ```text
@@ -209,6 +213,7 @@ CH2PS4/
 ├── backend/
 │   └── CH2PS4Pkg.cs          # C# bridge to LibOrbisPkg
 ├── tests/                   # Native, MIDI and settings tests
+├── third-party/             # LibForge/MidiCS source, licenses and build tests
 ├── CMakeLists.txt
 ├── build-windows.ps1
 ├── vcpkg.json
@@ -246,11 +251,12 @@ Other core dependencies and notices must accompany the runtime bundle.
 | Windows build of the new CLI and PKG backend | Tested |
 | PKG generation from an existing GP4 | Tested — 25/25 package checks passed |
 | PKG conversion from original charts through the GUI | Pending integration test |
-| Combined GP4 + PKG export in Windows | Pending integration test |
+| Combined GP4 + PKG export in Windows (prepared input, CLI) | Tested with the rebuilt UTF-8 libraries |
+| Rebuilt LibForge and MidiCS | 34/34 checks with a real chart, six reference outputs identical |
 | New GUI cancellation behavior | Pending runtime test |
 | Physical PS4 installation and gameplay of generated PKGs | Not yet tested |
 
-The alpha.2-test1 native test suite passed 57 CLI tests, 21 MIDI tests and 15 configuration tests (93 total) in the Linux development environment. Package orchestration was tested there with a simulated backend, not real PS4 packages. The Windows test of the real managed PKG backend separately reproduced the previously validated package byte for byte.
+The alpha.2-test1 native test suite passed 57 CLI tests, 21 MIDI tests and 15 configuration tests (93 total) in the Linux development environment. Package orchestration was tested there with a simulated backend, not real PS4 packages. The Windows test of the real managed PKG backend separately reproduced the previously validated package byte for byte. A later A/B test with the reconstructed UTF-8 libraries produced all ten GP4 payload files identically. The only project XML difference was the creation timestamp; after matching the timestamp, the generated PKG SHA-256 was identical. [Validation details](third-party/UTF8-VALIDATION.md).
 
 Future work includes finishing Windows GUI integration tests, improving conversion compatibility and validating generated packages on supported physical PS4 test environments.
 

@@ -58,3 +58,8 @@ CTestTestfile.cmake
 
 # Keep CH2PS4.ini as a template; do not commit personal settings.
 /CH2PS4.local.ini
+
+# Third-party managed library build outputs (source and notices stay tracked).
+/third-party/**/bin/
+/third-party/**/obj/
+/third-party/rebuilt*/
