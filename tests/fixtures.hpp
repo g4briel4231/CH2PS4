@@ -1,0 +1,16 @@
+#pragma once
+#include "common.hpp"
+namespace fixtures {
+using namespace ch;
+inline const S png("\x89PNG\r\n\x1a\n",8);
+inline void ch_song(const P& p,const S& title="Zóio De Lula",bool midi=false){fs::create_directories(p);write(p/"song.ini","[song]\nname = "+title+"\nartist = Charlie Brown Jr.\n");if(midi)write(p/"notes.mid",S("MThd\0\0\0\x06\0\0\0\x01\x01\xe0",14));else write(p/"notes.chart","[Song]\n{\nResolution = 192\n}\n[SyncTrack]\n{\n0 = B 120000\n}\n");write(p/"song.opus","synthetic");}
+inline void rb(const P& p,const S& title="Zóio De Lula",const S& name="old"){auto d=p/path(name);fs::create_directories(d/"gen");write(p/"songs.dta","; preserve "+name+"\n('"+name+"' (name \""+title+"\") (artist \"old\") (song_id 652780576) (song (name \"songs/"+name+"/"+name+"\")) (album_art \"songs/"+name+"/gen/"+name+"_keep.png_xbox\"))\n");write(d/path(name+".mid"),"MIDI synthetic");write(d/path(name+".mogg"),"MOGG synthetic");write(d/"gen"/path(name+"_keep.png_xbox"),"art synthetic");}
+inline void gp4(const P& p,const S& name){fs::create_directories(p/"sce_sys");write(p/"sce_sys"/"param.sfo",S("\0PSF",4)+"synthetic");write(p/"sce_sys"/"icon0.png",png);auto d=p/"songs"/path(name);fs::create_directories(d);for(auto e:{".mogg",".mogg.dta",".moggsong",".rbmid_ps4",".rbsong",".songdta_ps4",".lipsync_ps4"})write(d/path(name+e),"synthetic");write(d/path(name+".moggsong"),"(mogg_path \""+name+".mogg\")\n(midi_path \""+name+".rbmid\")\n");S xml="<psproject><volume><volume_type>pkg_ps4_ac_data</volume_type><package content_id=\"UP8802-CUSA02084_00-TESTXXXXXXXX1234\"/></volume><files>";for(auto& e:fs::recursive_directory_iterator(p))if(e.is_regular_file()){auto rel=u8(e.path().lexically_relative(p));S local=rel;std::replace(local.begin(),local.end(),'/','\\');xml+="<file targ_path=\""+rel+"\" orig_path=\""+local+"\"/>";}xml+="</files></psproject>";write(p/"project.gp4",xml);}
+inline void legacy(const P& dir){fs::create_directories(dir);for(auto n:{"CH2GP4.exe","LibForge.dll","GameArchives.dll","DtxCS.dll","MidiCS.dll","LibOrbisPkg.dll"})write(dir/path(n),"MZ synthetic");write(dir/"icon0.png",png);}
+inline uint32_t crc32(const S& s){uint32_t crc=~0U;for(unsigned char c:s){crc^=c;for(int j=0;j<8;++j)crc=(crc>>1)^(0xedb88320U&uint32_t(-int(crc&1)));}return ~crc;}
+inline void w16(S& s,uint32_t n){s+=char(n&255);s+=char((n>>8)&255);}
+inline void w32(S& s,uint32_t n){w16(s,n);w16(s,n>>16);}
+inline void zip(const P& p,const std::vector<std::pair<S,S>>& entries){S body,cd;for(auto& [name,data]:entries){uint32_t off=uint32_t(body.size()),crc=crc32(data),n=uint32_t(data.size()),nl=uint32_t(name.size());w32(body,0x04034b50);w16(body,20);w16(body,0x800);w16(body,0);w16(body,0);w16(body,0);w32(body,crc);w32(body,n);w32(body,n);w16(body,nl);w16(body,0);body+=name+data;
+w32(cd,0x02014b50);w16(cd,0x314);w16(cd,20);w16(cd,0x800);w16(cd,0);w16(cd,0);w16(cd,0);w32(cd,crc);w32(cd,n);w32(cd,n);w16(cd,nl);w16(cd,0);w16(cd,0);w16(cd,0);w16(cd,0);w32(cd,0100644U<<16);w32(cd,off);cd+=name;}
+auto off=uint32_t(body.size());body+=cd;w32(body,0x06054b50);w16(body,0);w16(body,0);w16(body,uint32_t(entries.size()));w16(body,uint32_t(entries.size()));w32(body,uint32_t(cd.size()));w32(body,off);w16(body,0);write(p,body);}
+}
